@@ -2,6 +2,19 @@ import { Project } from './types';
 
 export const projects: Project[] = [
   {
+    id: '14',
+    title: '16 W Dual Push-Pull Amplifier',
+    description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W peak dual push-pull audio amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 16.6 W peak into a 4 Ω load. At full output (about 8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next steps are stabilizing it and designing the filter stage.',
+    date: 'Dec 2026 - Present',
+    tags: ['Analog Circuits', 'Power Amplifier', 'Op-Amps', 'Test & Measurement'],
+    imageUrl: '/amplifier_bench_test.jpg',
+    imageUrls: [
+      '/amplifier_bench_test.jpg',
+      '/amplifier_board.jpg',
+      '/amplifier_scope.jpg'
+    ]
+  },
+  {
     id: '0',
     title: 'Air to Water Heatpump',
     description: 'An ongoing project to build a custom Air to Water Heatpump system. It was initially constructed and tested utilizing an aftermarket Universal VFD to validate the system mechanics. The end goal is to utilize my custom-designed Variable Frequency Drive (VFD) controller to drive the hermetically sealed compressor using Sensorless Field Oriented Control (FOC). The COP of the unoptimized system was recorded at 2.9.',
@@ -26,19 +39,6 @@ export const projects: Project[] = [
       '/Screenshot From 2026-08-08 22-35-53.png',
       '/Screenshot From 2026-08-08 22-35-54.png',
       '/emi_filter_plot.svg'
-    ]
-  },
-  {
-    id: '14',
-    title: '16 W Dual Push-Pull Amplifier',
-    description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W peak dual push-pull audio amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 16.6 W peak into a 4 Ω load. At full output (about 8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next steps are stabilizing it and designing the filter stage.',
-    date: 'Dec 2026 - Present',
-    tags: ['Analog Circuits', 'Power Amplifier', 'Op-Amps', 'Test & Measurement'],
-    imageUrl: '/amplifier_bench_test.jpg',
-    imageUrls: [
-      '/amplifier_bench_test.jpg',
-      '/amplifier_board.jpg',
-      '/amplifier_scope.jpg'
     ]
   },
   {
