@@ -32,7 +32,7 @@ export const projects: Project[] = [
     id: '14',
     title: '16 W Dual Push-Pull Amplifier',
     description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W peak dual push-pull audio amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 16.6 W peak into a 4 Ω load. At full output (about 8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next steps are stabilizing it and designing the filter stage.',
-    date: 'Winter 2026–27',
+    date: 'Dec 2026 - Present',
     tags: ['Analog Circuits', 'Power Amplifier', 'Op-Amps', 'Test & Measurement'],
     imageUrl: '/amplifier_bench_test.jpg',
     imageUrls: [
