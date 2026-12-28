@@ -70,6 +70,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             return (
               <img
                 key={item.url}
+                loading="lazy"
                 src={item.url}
                 alt={`${project.title} - Media ${i + 1}`}
                 className={`absolute inset-0 h-full w-full transition-all duration-700 ease-out ${
@@ -87,7 +88,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           <>
             <button 
               onClick={handlePrevMedia}
-              className="absolute top-4 right-18 z-30 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all duration-300 hover:bg-white/30 hover:-translate-y-1 focus:outline-none opacity-0 group-hover:opacity-100"
+              className="absolute top-4 right-18 z-30 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all duration-300 hover:bg-white/30 hover:-translate-y-1 focus:outline-none pointer-fine:opacity-0 group-hover:opacity-100"
               aria-label="Previous media"
               style={{ right: '80px' }}
             >
@@ -95,7 +96,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             </button>
             <button 
               onClick={handleNextMedia}
-              className="absolute top-4 right-4 z-30 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all duration-300 hover:bg-white/30 hover:-translate-y-1 focus:outline-none opacity-0 group-hover:opacity-100"
+              className="absolute top-4 right-4 z-30 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white shadow-lg transition-all duration-300 hover:bg-white/30 hover:-translate-y-1 focus:outline-none pointer-fine:opacity-0 group-hover:opacity-100"
               aria-label="Next media"
             >
               <ArrowRight className="h-6 w-6" />

@@ -15,7 +15,7 @@ export const projects: Project[] = [
   {
     id: '1',
     title: 'Variable Frequency Drive Controller',
-    description: 'Designed a custom VFD controller for precise regulation of a PMSM motor\\'s speed and torque. Developed power conversion circuitry capable of converting 240V split-phase input into HV DC 3-phase output. The end goal is to utilize this VFD to control hermetically sealed compressors for my custom heatpump utilizing Sensorless Field Oriented Control (FOC). The board is still in the design stage and hasn\\'t been built yet, and the firmware has a long way to go.',
+    description: 'Designed a custom VFD controller for precise regulation of a PMSM\\'s speed and torque. The power stage is designed to rectify a 240V split-phase input to a 339V DC bus and invert it to a 3-phase output. The end goal is to utilize this VFD to control hermetically sealed compressors for my custom heatpump utilizing Sensorless Field Oriented Control (FOC). The board is still in the design stage and hasn\\'t been built yet, and the firmware has a long way to go.',
     date: 'Jun 2026 - Present',
     tags: ['KiCad', 'Power Electronics', 'Hardware Design'],
     imageUrl: '/Screenshot From 2026-08-08 22-35-36.png',
@@ -33,7 +33,7 @@ export const projects: Project[] = [
   {
     id: '14',
     title: '16 W Dual Push-Pull Amplifier',
-    description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W dual push-pull amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 20 W peak into a 4 Ω load. At full output (8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next step is designing the filtering stage.',
+    description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W peak dual push-pull audio amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 16.6 W peak into a 4 Ω load. At full output (about 8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next steps are stabilizing it and designing the filter stage.',
     date: 'Winter 2026–27',
     tags: ['Analog Circuits', 'Power Amplifier', 'Op-Amps', 'Test & Measurement'],
     imageUrl: '/amplifier_bench_test.jpg',
@@ -59,7 +59,7 @@ export const projects: Project[] = [
   {
     id: '2',
     title: 'IoT HVAC Control System & Custom PCB',
-    description: 'Engineered a custom PCB to interface directly with a Midea AC unit, replacing the proprietary hardware to enable localized control. Integrated a custom OpenSource API to establish seamless wireless communication between custom hardware and a mobile application.',
+    description: 'Engineered a custom PCB to interface directly with a Midea AC unit, replacing the proprietary hardware to enable localized control. Integrated a custom open-source API to establish seamless wireless communication between custom hardware and a mobile application.',
     date: 'Jun 2026',
     tags: ['PCB Design', 'C++', 'API Integration'],
     imageUrl: '/Midea_Dongle.png',
@@ -71,11 +71,11 @@ export const projects: Project[] = [
   {
     id: '3',
     title: 'IR Remote',
-    description: 'Designed and developed an event-driven IR remote control firmware using a PIC18F56Q24 microcontroller. The project integrated C and Assembly to configure multiple peripherals including Timer, ADC, and Capture/Compare/PWM (CCP) modules for encoding IR LED signals. Implemented interrupt handlers for debounce and repeat timers, while optimizing power consumption by leveraging idle and low-power sleep modes. Also developed a 4-bit binary LED counter written entirely in Assembly to interact with digital I/O.',
+    description: 'Designed and developed event-driven IR remote control firmware on a PIC18F56Q24 microcontroller. The project integrated C and Assembly to configure multiple peripherals including Timer, ADC, and Capture/Compare/PWM (CCP) modules for encoding IR LED signals. Implemented interrupt handlers for debounce and repeat timers, while optimizing power consumption by leveraging idle and low-power sleep modes. Also developed a 4-bit binary LED counter written entirely in Assembly to interact with digital I/O.',
     date: 'Feb 2026',
     tags: ['C', 'Assembly', 'Embedded Systems', 'MPLAB', 'PIC18F56Q24'],
     imageUrl: '/PXL_20251201_144614273(1).jpg',
-    videoUrl: '/PXL_20260221_022701843 (0:04.7 - 0:10.2) (0:00 - 0:02.2).mp4'
+    videoUrl: '/ir_remote_demo.mp4'
   },
   {
     id: '13',
@@ -83,7 +83,8 @@ export const projects: Project[] = [
     description: 'Developed a comprehensive 2D game in Java as the final project for CSSE220. Applied object-oriented design principles, data structures, and GUI development techniques to create an interactive and engaging gameplay experience.',
     date: 'Nov 2025',
     tags: ['Java', 'Object-Oriented Programming', 'Game Development', 'GUI'],
-    imageUrl: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/Screenshot From 2026-08-10 10-41-46.png',
+    imageUrls: ['/Screenshot From 2026-08-10 10-41-46.png', '/Screenshot From 2026-08-10 10-42-33.png']
   },
   {
     id: '1.7',

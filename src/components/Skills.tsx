@@ -18,17 +18,17 @@ const skillCategories = [
   {
     title: 'Hardware & Electronics',
     icon: CircuitBoard,
-    skills: ['PCB Design', 'KiCad', 'Power Electronics', 'Analog Circuits', 'Digital Logic', 'FPGA', 'Verilog', 'EMI/EMC', 'Signal Integrity']
+    skills: ['PCB Design', 'KiCad', 'OrCAD', 'LTspice', 'PSpice', 'Power Electronics', 'Analog Circuits', 'Digital Logic', 'FPGA', 'Verilog', 'EMI/EMC', 'Signal Integrity']
   },
   {
     title: 'Embedded & Microcontrollers',
     icon: Cpu,
-    skills: ['C/C++', 'Assembly', 'ESP32', 'PIC18F56Q24', '6502', 'MPLAB', 'Embedded Systems', 'RTOS']
+    skills: ['C/C++', 'Assembly', 'ESP32', 'Arduino', 'PIC18F56Q24', 'dsPIC33', '6502', 'MPLAB', 'Embedded Systems', 'RTOS']
   },
   {
     title: 'Software & Algorithms',
     icon: Code,
-    skills: ['Java', 'MATLAB', 'OOP', 'Computer Vision', 'API Integration', 'System Design']
+    skills: ['Python', 'Java', 'MATLAB', 'OOP', 'Computer Vision', 'API Integration', 'System Design']
   },
   {
     title: 'Tools & Fabrication',
