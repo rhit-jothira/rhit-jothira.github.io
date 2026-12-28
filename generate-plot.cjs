@@ -130,7 +130,7 @@ svg += `<text x="${margin.left + 70}" y="${height - margin.bottom - 51}" font-si
 svg += `<line x1="${margin.left + 30}" y1="${height - margin.bottom - 35}" x2="${margin.left + 60}" y2="${height - margin.bottom - 35}" stroke="#3b82f6" stroke-width="3" />`;
 svg += `<text x="${margin.left + 70}" y="${height - margin.bottom - 31}" font-size="12" fill="#d1d5db">CM Final</text>`;
 
-svg += `<text x="${width/2}" y="${margin.top - 15}" font-size="16" font-weight="bold" text-anchor="middle" fill="#f3f4f6">Final Assembled Filter — DM and CM Transfer Functions</text>`;
+svg += `<text x="${width/2}" y="${margin.top - 15}" font-size="16" font-weight="bold" text-anchor="middle" fill="#f3f4f6">Simulated DM and CM Transfer Functions (LTspice)</text>`;
 svg += `<text x="${width/2}" y="${height - 15}" font-size="12" text-anchor="middle" fill="#9ca3af">Flat passbands to ~5 kHz, damped resonances, and strong attenuation across CISPR band (shaded).</text>`;
 
 svg += `</svg>`;

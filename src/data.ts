@@ -13,7 +13,7 @@ export const projects: Project[] = [
   {
     id: '1',
     title: 'Variable Frequency Drive Controller',
-    description: 'Designed a custom VFD controller for precise regulation of a PMSM motor\'s speed and torque. Developed power conversion circuitry capable of converting 240V split-phase input into HV DC 3-phase output. The end goal is to utilize this VFD to control hermetically sealed compressors for my custom heatpump utilizing Sensorless Field Oriented Control (FOC). Currently, the hardware implementation is finished, but the firmware has quite a long way to go.',
+    description: 'Designed a custom VFD controller for precise regulation of a PMSM motor\'s speed and torque. Developed power conversion circuitry capable of converting 240V split-phase input into HV DC 3-phase output. The end goal is to utilize this VFD to control hermetically sealed compressors for my custom heatpump utilizing Sensorless Field Oriented Control (FOC). The board is still in the design stage and hasn\'t been built yet, and the firmware has a long way to go.',
     date: 'Jun 2026 - Present',
     tags: ['KiCad', 'Power Electronics', 'Hardware Design'],
     imageUrl: '/Screenshot From 2026-08-08 22-35-36.png',
@@ -29,9 +29,22 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: '14',
+    title: '16 W Dual Push-Pull Amplifier',
+    description: 'An ongoing project with a partner for ECE 454 (System Level Analog Electronics) to build a 16 W dual push-pull amplifier from scratch. I designed the push-pull stage, and in initial testing it delivered 20 W peak into a 4 Ω load. At full output (8 V, 2 A) the signal is still noisy, mainly because of instability in the TL074 op-amp. The next step is designing the filtering stage.',
+    date: 'Winter 2026–27',
+    tags: ['Analog Circuits', 'Power Amplifier', 'Op-Amps', 'Test & Measurement'],
+    imageUrl: '/amplifier_bench_test.jpg',
+    imageUrls: [
+      '/amplifier_bench_test.jpg',
+      '/amplifier_board.jpg',
+      '/amplifier_scope.jpg'
+    ]
+  },
+  {
     id: '1.5',
     title: 'Custom EMI Filter for Bench Instrumentation',
-    description: 'Designed, characterized, and validated a single-stage EMI filter to protect a benchtop oscilloscope and AWG from mains-borne noise. Constructed primarily from components salvaged from decommissioned server power supplies. Features a conventional π-network topology with a tuned parallel RC damper (3.3 Ω, 4 µF) to suppress DM leakage-inductance resonance. Achieved a near-Butterworth response with 20–42 dB of attenuation across the CISPR conducted-emissions band and a verified 31 dB rejection of real-world inverter-drive noise at 308 kHz.',
+    description: 'Designed and built a single-stage EMI filter to protect a benchtop oscilloscope and AWG from mains-borne noise. Constructed primarily from components salvaged from decommissioned server power supplies. Features a conventional π-network topology with a tuned parallel RC damper (3.3 Ω, 4 µF) to suppress DM leakage-inductance resonance. In LTspice simulation, it gives a near-Butterworth response with 20–42 dB of attenuation across the CISPR conducted-emissions band and 31 dB at 308 kHz for inverter-drive noise.',
     date: 'Jul 2026',
     tags: ['Hardware Design', 'EMI/EMC', 'Signal Integrity', 'Power Electronics'],
     imageUrl: '/PXL_20260721_145956546.jpg',
