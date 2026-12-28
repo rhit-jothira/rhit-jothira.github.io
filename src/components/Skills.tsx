@@ -23,7 +23,7 @@ const skillCategories = [
   {
     title: 'Embedded & Microcontrollers',
     icon: Cpu,
-    skills: ['C/C++', 'Assembly', 'ESP32', 'Arduino', 'PIC18F56Q24', 'dsPIC33', '6502', 'MPLAB', 'Embedded Systems', 'RTOS']
+    skills: ['C/C++', 'Assembly', 'ESP32', 'Arduino', 'PIC18F56Q24', 'dsPIC33', '6502', 'MPLAB', 'Embedded Systems']
   },
   {
     title: 'Software & Algorithms',

@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Linkedin } from 'lucide-react';
+import { Linkedin, Mail } from 'lucide-react';
 
 export function Navbar() {
   return (
@@ -17,6 +17,10 @@ export function Navbar() {
       <div className="flex items-center gap-6 text-sm font-medium text-slate-400">
         <a href="#skills" className="hover:text-white transition-colors">Skills</a>
         <a href="#projects" className="hover:text-white transition-colors">Projects</a>
+        <a href="mailto:jothira@rose-hulman.edu" className="hover:text-white transition-colors">
+          <span className="sr-only">Email</span>
+          <Mail className="h-5 w-5" />
+        </a>
         <a href="https://www.linkedin.com/in/arjun-jothiramalingamlakshmi-140639344/" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
           <span className="sr-only">LinkedIn</span>
           <Linkedin className="h-5 w-5" />

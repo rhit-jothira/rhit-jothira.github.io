@@ -127,22 +127,6 @@ export const projects: Project[] = [
     imageUrl: '/1756094283512.jpg'
   },
   {
-    id: '9',
-    title: '74HC595N 7-Segment Display PCB',
-    description: 'My first ever PCB design. Design and fabrication of a simple PCB for a 7-segment display using a 74HC595N shift register. Created an efficient, compact PCB design to drive a 7-segment display, showcasing skills in digital electronics and space optimization. Practiced fundamental circuit design principles and component layout.',
-    date: 'Dec 2024',
-    tags: ['PCB Design', 'Digital Electronics', 'Shift Register'],
-    imageUrl: '/20240221_201219.jpg'
-  },
-  {
-    id: '10',
-    title: 'PWM Control PCB with 555 Timer',
-    description: 'Design and fabrication of a simple PCB for Pulse Width Modulation (PWM) control using a 555 timer. Designed a compact and effective PCB to generate a variable-duty-cycle signal, demonstrating a solid understanding of analog circuit design. Gained practical experience with a foundational and versatile integrated circuit, the 555 timer.',
-    date: 'Dec 2024',
-    tags: ['PCB Design', 'Analog Circuits', '555 Timer'],
-    imageUrl: '/20240522_210235.jpg'
-  },
-  {
     id: '11',
     title: 'ESP32 Smart Clock',
     description: 'A smart clock that utilizes NTP time servers for synchronization and fetches real-time data from Weather.gov and WeatherAPI. Features include current conditions, temperature, daily highs/lows, and AQI (processed into a 1-5 category scale). I reverse-engineered the display\\'s proprietary connector to ensure ESP32 compatibility using TTL logic, and integrated moon phase tracking along with daily forecasts.',
@@ -150,6 +134,22 @@ export const projects: Project[] = [
     tags: ['ESP32', 'C++', 'Hardware Reverse Engineering', 'API Integration'],
     imageUrl: '/PXL_20240807_222914381.jpg',
     imageUrls: ['/PXL_20240807_222914381.jpg', '/PXL_20240820_190720992.jpg'],
+  },
+  {
+    id: '10',
+    title: 'PWM Control PCB with 555 Timer',
+    description: 'Design and fabrication of a simple PCB for Pulse Width Modulation (PWM) control using a 555 timer. Designed a compact and effective PCB to generate a variable-duty-cycle signal, demonstrating a solid understanding of analog circuit design. Gained practical experience with a foundational and versatile integrated circuit, the 555 timer.',
+    date: 'May 2024',
+    tags: ['PCB Design', 'Analog Circuits', '555 Timer'],
+    imageUrl: '/20240522_210235.jpg'
+  },
+  {
+    id: '9',
+    title: '74HC595N 7-Segment Display PCB',
+    description: 'My first ever PCB design. Design and fabrication of a simple PCB for a 7-segment display using a 74HC595N shift register. Created an efficient, compact PCB design to drive a 7-segment display, showcasing skills in digital electronics and space optimization. Practiced fundamental circuit design principles and component layout.',
+    date: 'Feb 2024',
+    tags: ['PCB Design', 'Digital Electronics', 'Shift Register'],
+    imageUrl: '/20240221_201219.jpg'
   },
   {
     id: '12',
